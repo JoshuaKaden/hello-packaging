@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+
+Name=hello-packaging
+Comment=This is a learning app, following the tutorial
+Categories=Education;GTK;
+
+Icon=hello-packaging
+Exec=hello-packaging
+Terminal=false
