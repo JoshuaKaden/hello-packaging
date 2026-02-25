@@ -6,7 +6,7 @@
  public class MyApp : Gtk.Application {
      public MyApp () {
          Object (
-             application_id: "io.github.joshuakaden.gtk-josh",
+             application_id: "io.github.joshuakaden.hello-packaging",
              flags: ApplicationFlags.DEFAULT_FLAGS
          );
      }
