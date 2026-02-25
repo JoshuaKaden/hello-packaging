@@ -1,0 +1,16 @@
+# 
+project('io.github.joshuakaden.hello-packaging',
+    'vala', 'c',
+    meson_version: '>= 0.56.0'
+)
+
+executable(
+    meson.project_name(),
+    'src' / 'Application.vala',
+    dependencies: [
+        dependency('gtk4')
+    ],
+    install: true
+)
+
+
